@@ -34,11 +34,14 @@ for n = 1:N
         end
     end
 end
+disp("Linear convolution using formula:");
+disp(y);
 ```
 
 **PROGRAM (Circular Convolution):**
-```
+
 // Circular Convolution
+```
 clc;
 clear;
 
