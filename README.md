@@ -80,5 +80,3 @@ disp(y);
 
 Linear and Circular Convolution are successfully executed in scilab.
 
-disp("Linear convolution using formula:");
-disp(y);
